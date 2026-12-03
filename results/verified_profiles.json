@@ -1,0 +1,28 @@
+{
+  "metrics": [
+    {
+      "profile": "main_table",
+      "proteins": 592,
+      "residues": 269026,
+      "classification_threshold": 0.20071260631084442,
+      "AUPR": 0.7433187295754726,
+      "AUC": 0.9800926966061312,
+      "Precision": 0.768033946251768,
+      "Recall": 0.6759336099585063,
+      "F1": 0.7190465680865151
+    },
+    {
+      "profile": "without_tmalign",
+      "proteins": 592,
+      "residues": 269026,
+      "classification_threshold": 0.200713,
+      "AUPR": 0.7010595594213872,
+      "AUC": 0.976144322193001,
+      "Precision": 0.7350764676862358,
+      "Recall": 0.6182572614107884,
+      "F1": 0.6716249718278116
+    }
+  ],
+  "AUPR_definition": "pooled residue average_precision_score",
+  "classification": "fixed profile threshold, probability>=threshold"
+}

@@ -1,0 +1,10 @@
+{
+  "checkpoints": [
+    {
+      "profile": "main_table",
+      "path": "weights/dualevo_main.ckpt",
+      "sha256": "c5e57470529e353e5f53bee8947f3f5aff3152143397a13fff9102e9258cbfc7",
+      "bytes": 5205531
+    }
+  ]
+}
